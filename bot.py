@@ -12,8 +12,8 @@ from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 # ══════════════════════════════════════════════════════════════════════════════
 #  CONFIGURATION  —  edit these or set via environment variables
 # ══════════════════════════════════════════════════════════════════════════════
-BOT_TOKEN        = os.getenv('BOT_TOKEN',  '8795496836:AAFzOOw3ZCJXYVCqeWhuouUjkyF-b7C9hVs')
-CHAT_ID          = os.getenv('CHAT_ID',    '-1002417830755')
+BOT_TOKEN        = os.getenv('BOT_TOKEN',  'YOUR_BOT_TOKEN')
+CHAT_ID          = os.getenv('CHAT_ID',    'YOUR_CHAT_ID')
 LANGUAGE         = os.getenv('LANGUAGE',   'en')   # 'it' | 'en'
 CHANGE_THRESHOLD = float(os.getenv('CHANGE_THRESHOLD', '0.5'))  # % min to trigger
 
